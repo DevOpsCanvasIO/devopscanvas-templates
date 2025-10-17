@@ -1,0 +1,7 @@
+name: deploy
+on: [push]
+jobs:
+  build-and-sign:
+    uses: ORG/devopscanvas-control-plane/.github/workflows/container-build-keyless.yml@main
+    with:
+      image: ghcr.io/ORG/hello-canvas
